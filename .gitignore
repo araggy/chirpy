@@ -1,0 +1,3 @@
+/out
+.env
+*_test.go
